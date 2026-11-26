@@ -1,4 +1,4 @@
-# Labyrinthe en Java
+# Fil d’Ariane
 
 **Projet de L2 · FADLI Hamza · 14 jours de réalisation**
 
